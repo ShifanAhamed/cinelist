@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Cinematic Movie Watchlist Design System */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bebas+Neue&display=swap');
+
+@layer base {
+  :root {
+    /* Cinematic dark theme */
+    --background: 220 15% 8%;
+    --foreground: 45 100% 95%;
+
+    --card: 220 15% 12%;
+    --card-foreground: 45 100% 95%;
+
+    --popover: 220 15% 10%;
+    --popover-foreground: 45 100% 95%;
+
+    /* Gold/amber primary for movie highlights */
+    --primary: 45 96% 64%;
+    --primary-foreground: 220 15% 8%;
+
+    /* Red secondary for action buttons */
+    --secondary: 0 84% 55%;
+    --secondary-foreground: 45 100% 95%;
+
+    --muted: 220 15% 20%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 220 15% 18%;
+    --accent-foreground: 45 100% 95%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 45 100% 95%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 15%;
+    --ring: 45 96% 64%;
+
+    --radius: 0.75rem;
+
+    /* Movie-specific design tokens */
+    --cinema-gold: 45 96% 64%;
+    --cinema-red: 0 84% 55%;
+    --cinema-blue: 220 70% 50%;
+    --cinema-dark: 220 15% 8%;
+    --cinema-darker: 220 20% 5%;
+    --cinema-light: 220 10% 60%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(220 15% 8%) 0%, hsl(220 20% 5%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(220 15% 12%) 0%, hsl(220 15% 10%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(45 96% 64%) 0%, hsl(38 92% 58%) 100%);
+    --gradient-red: linear-gradient(135deg, hsl(0 84% 55%) 0%, hsl(0 72% 50%) 100%);
+
+    /* Shadows */
+    --shadow-card: 0 4px 20px -4px hsl(220 20% 5% / 0.4);
+    --shadow-glow: 0 0 30px hsl(45 96% 64% / 0.2);
+    --shadow-red-glow: 0 0 25px hsl(0 84% 55% / 0.3);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-['Inter'];
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-['Bebas_Neue'];
+  }
+}
+
+@layer components {
+  .cinema-card {
+    @apply bg-card border border-border rounded-lg shadow-[var(--shadow-card)] transition-[var(--transition-smooth)];
+  }
+  
+  .cinema-card:hover {
+    @apply shadow-[var(--shadow-glow)] transform scale-105;
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .gradient-gold {
+    background: var(--gradient-gold);
+  }
+  
+  .gradient-red {
+    background: var(--gradient-red);
+  }
+}
